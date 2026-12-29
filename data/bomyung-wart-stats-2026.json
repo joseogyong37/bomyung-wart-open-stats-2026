@@ -1,0 +1,148 @@
+{
+  "dataset_id": "bomyung-wart-clinical-archive-stats-2026",
+  "title": "Bomyung Korean Medicine Clinic Anonymized Wart Archive Statistics (2026)",
+  "title_ko": "보명한의원 원내 익명 사마귀 기록 통계 데이터셋 (2026)",
+  "publisher": "Bomyung Korean Medicine Clinic (보명한의원 · 서울 강남역 9번 출구)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "generated_at": "2026-12-28",
+  "source": "live_d1_api",
+  "medical_and_privacy_notice": "100% anonymized aggregate metadata from Bomyung Clinic's internal wart archive (zero PII, zero patient names/contacts). This descriptive dataset reflects internal clinical record distributions only; it is NOT a controlled clinical trial and does not guarantee treatment outcomes or duration. Individual responses vary.",
+  "summary_totals": {
+    "published_clinical_cases": 579,
+    "published_patient_reviews": 701,
+    "combined_case_and_review_records": 1280,
+    "public_qna_archive_count": 5769,
+    "historical_prescription_records_2009_2025": 43007,
+    "years_focused_on_warts": 24
+  },
+  "cases_by_category": {
+    "편평사마귀": 207,
+    "발바닥사마귀": 162,
+    "물사마귀": 108,
+    "일반사마귀": 79,
+    "곤지름": 23
+  },
+  "reviews_by_category": {
+    "편평사마귀": 296,
+    "일반사마귀": 181,
+    "물사마귀": 109,
+    "발바닥사마귀": 97,
+    "곤지름": 18
+  },
+  "combined_by_category": {
+    "편평사마귀": 503,
+    "일반사마귀": 260,
+    "발바닥사마귀": 259,
+    "물사마귀": 217,
+    "곤지름": 41
+  },
+  "cases_by_situation_hook": {
+    "아이 울지 않는 저자극 케어": 151,
+    "6개월~1년+ 장기·난치성 기록": 124,
+    "발바닥 보행통 · 손톱 변형": 112,
+    "얼굴·목 잡티 오인 · 흉터 걱정": 88,
+    "냉동·레이저 후 또 재발": 82,
+    "혼자 고민한 비공개 곤지름": 22
+  },
+  "reviews_by_situation_hook": {
+    "냉동·레이저 후 또 재발": 208,
+    "아이 울지 않는 저자극 케어": 154,
+    "6개월~1년+ 장기·난치성 기록": 143,
+    "얼굴·목 잡티 오인 · 흉터 걱정": 109,
+    "발바닥 보행통 · 손톱 변형": 69,
+    "혼자 고민한 비공개 곤지름": 18
+  },
+  "age_distribution_in_tagged_cases": {
+    "n_tagged": 509,
+    "breakdown": {
+      "20대": 186,
+      "30대": 132,
+      "10대": 83,
+      "10대 이하 (소아·아동)": 62,
+      "40대": 34,
+      "50대": 7,
+      "60대": 3,
+      "70대": 2
+    }
+  },
+  "sex_distribution_in_tagged_cases": {
+    "n_tagged": 357,
+    "breakdown": {
+      "남성": 184,
+      "여성": 173
+    }
+  },
+  "recorded_care_duration_months": {
+    "n_cases_with_explicit_months": 574,
+    "median_months": 4.0,
+    "mean_months": 4.3,
+    "p25_months": 3.0,
+    "p75_months": 6.0,
+    "buckets": {
+      "1~2개월": 143,
+      "3~4개월": 214,
+      "5~6개월": 128,
+      "7~12개월": 85,
+      "12개월 초과": 4
+    },
+    "by_category": {
+      "발바닥사마귀": {
+        "n_with_duration": 161,
+        "median_months": 5.0,
+        "iqr_months": "3.0~7.0",
+        "over_6m_pct": 25.5
+      },
+      "편평사마귀": {
+        "n_with_duration": 205,
+        "median_months": 3.0,
+        "iqr_months": "2.0~5.0",
+        "over_6m_pct": 12.2
+      },
+      "일반사마귀": {
+        "n_with_duration": 79,
+        "median_months": 4.0,
+        "iqr_months": "2.0~6.0",
+        "over_6m_pct": 19.0
+      },
+      "물사마귀": {
+        "n_with_duration": 107,
+        "median_months": 3.0,
+        "iqr_months": "2.0~4.0",
+        "over_6m_pct": 5.6
+      },
+      "곤지름": {
+        "n_with_duration": 22,
+        "median_months": 4.0,
+        "iqr_months": "3.0~5.0",
+        "over_6m_pct": 9.1
+      }
+    }
+  },
+  "prior_treatment_and_recurrence_signals": {
+    "cases_mentioning_prior_removal_or_dermatology": 228,
+    "cases_mentioning_prior_removal_pct": 39.4,
+    "cases_mentioning_otc_or_self_irritation": 14,
+    "cases_mentioning_recurrence": 8,
+    "reviews_mentioning_prior_removal_or_dermatology": 208,
+    "reviews_mentioning_prior_removal_pct": 29.7,
+    "reviews_mentioning_recurrence": 208
+  },
+  "qna_archive_categories": {
+    "편평사마귀": 1880,
+    "곤지름": 1443,
+    "물사마귀": 926,
+    "발바닥사마귀": 677,
+    "기타": 592,
+    "일반사마귀": 251
+  },
+  "methodology_and_denominators": {
+    "records_not_unique_patients": true,
+    "overlap_warning": "579 clinical cases + 701 patient reviews = 1,280 archive content entries. A patient may appear in both archives; this is NOT a unique patient count or treatment success rate denominator.",
+    "selection_bias_notice": "Published archive reflects consented records only and excludes incomplete or transferred cases.",
+    "prior_removal_denominators": {
+      "structured_chart_sample_n223_pct": 63.7,
+      "public_case_text_mention_n579_pct": 39.4,
+      "review_recurrence_tag_n701_pct": 29.7
+    }
+  }
+}
